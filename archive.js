@@ -2,7 +2,7 @@
 const archive = {ai: [], github: []}
 const section = document.body.dataset.section
 const directory = section ? '../' : ''
-const homepage = location.protocol === 'file:' ? directory + '../personal-pages/index.html' : 'https://wknight233.github.io/'
+const homepage = location.protocol === 'file:' ? directory + '../personal-pages/index.html' : 'https://fraudknight.github.io/'
 document.querySelectorAll('[data-home]').forEach(link => link.href = homepage)
 if (section) {
   const list = document.querySelector('#issues')
